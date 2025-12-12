@@ -27,6 +27,7 @@ git commit -m "your custom message about these changes"
 git pull
 ```
 
+
 #### Google Colab
 
 Google colab provides a similar environment to Noto, with additional access to GPUs (not needed in the first few labs). Note that you need to take care of storing the files permanently yourself (storing on Google Drive, downloading to a local machine, ...).
